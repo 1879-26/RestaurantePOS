@@ -1,0 +1,5 @@
+----- TICKET DE VENTA -----
+Hamburguesa x1 - S/ 15.0
+
+Total: S/ 15.0
+----------------------------

@@ -1,0 +1,7 @@
+----- TICKET DE VENTA -----
+Pizza x2 - S/ 50.0
+Hamburguesa x1 - S/ 15.0
+Bebida x3 - S/ 15.0
+
+Total: S/ 80.0
+----------------------------
